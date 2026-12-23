@@ -1,0 +1,2 @@
+# Local voice (VoxCPM2): installed only when the user downloads the Local voice in Settings
+voxcpm==2.0.3

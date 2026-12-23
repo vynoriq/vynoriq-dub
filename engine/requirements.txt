@@ -1,0 +1,8 @@
+faster-whisper
+demucs
+speechbrain
+soundfile
+websockets
+httpx
+scikit-learn
+huggingface_hub

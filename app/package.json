@@ -1,0 +1,50 @@
+{
+  "name": "vynoriq-dub",
+  "productName": "Vynoriq Dub",
+  "version": "1.0.0",
+  "description": "Vynoriq Dub",
+  "author": "Vynoriq",
+  "license": "MIT",
+  "private": true,
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "start": "npm run build && electron .",
+    "dist": "npm run build && electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.vynoriq.dub",
+    "productName": "Vynoriq Dub",
+    "directories": { "output": "release", "buildResources": "build" },
+    "files": ["dist/**", "electron/**", "package.json"],
+    "asarUnpack": ["electron/gemini_mode.cjs"],
+    "extraResources": [{ "from": "vendor/ffmpeg", "to": "ffmpeg" }, { "from": "licences", "to": "licences" }, { "from": "../engine", "to": "engine", "filter": ["dub.py", "setup_engine.py", "requirements.txt", "requirements_voice.txt", "vdub/**/*.py"] }],
+    "win": { "target": ["nsis"], "icon": "build/icon.ico" },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Vynoriq Dub",
+      "uninstallDisplayName": "Vynoriq Dub",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerSidebar": "build/installerSidebar.bmp",
+      "uninstallerSidebar": "build/installerSidebar.bmp"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0"
+  }
+}
