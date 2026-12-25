@@ -2,6 +2,13 @@
 
 > 🌐 **More free tools and Windows software at [vynoriq.com](https://vynoriq.com)**: [Free tools](https://vynoriq.com/tools/) · [Toolbox](https://vynoriq.com/tools/all/) · [Software](https://vynoriq.com/software/)
 
+## In short
+
+- **What it does:** A Windows app that dubs a video or audio file into another language, line by line, with AI voices.
+- **Why use it:** Reach viewers in other languages without hiring voice actors or paying per-minute dubbing fees. Free, on your own PC.
+- **Price:** Free. More free tools and software at [vynoriq.com](https://vynoriq.com).
+
+
 **A free Windows app that dubs a video or audio file into another language, line by line. It listens, translates each line, speaks it in a new voice and puts it at the original speaker's time.**
 
 [![MIT licence](https://img.shields.io/badge/licence-MIT-2f7d32)](LICENSE)
