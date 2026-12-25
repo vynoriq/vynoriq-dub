@@ -1,5 +1,7 @@
 # <img src="media/icon.png" width="56" height="56" align="top" alt="Vynoriq Dub icon"> Vynoriq Dub
 
+> 🌐 **More free tools and Windows software at [vynoriq.com](https://vynoriq.com)**: [Free tools](https://vynoriq.com/tools/) · [Toolbox](https://vynoriq.com/tools/all/) · [Software](https://vynoriq.com/software/)
+
 **A free Windows app that dubs a video or audio file into another language, line by line. It listens, translates each line, speaks it in a new voice and puts it at the original speaker's time.**
 
 [![MIT licence](https://img.shields.io/badge/licence-MIT-2f7d32)](LICENSE)
@@ -91,3 +93,11 @@ Google Gemini is an online service by Google, used with your own key under Googl
 | [Vynoriq Enhance](https://github.com/vynoriq/vynoriq-enhance) | Offline AI video upscaler to 4K |
 | [ShowMe](https://github.com/vynoriq/showme) | Learn a Windows program step by step |
 | [Vynoriq Wave](https://github.com/vynoriq/vynoriq-wave) | Voice cleaner |
+
+## More from Vynoriq
+
+🌐 **Visit [vynoriq.com](https://vynoriq.com)** for more free tools and software, all free to start and with no sign-up:
+
+- **[Free browser tools](https://vynoriq.com/tools/)**: PDF, images, video, Urdu, construction calculators. Everything runs in your browser and nothing is uploaded.
+- **[Toolbox](https://vynoriq.com/tools/all/)**: hundreds of small tools in one place.
+- **[Windows software](https://vynoriq.com/software/)**: Planner Pro, Commercial, DocControl, ShowMe, Dub, Enhance and more.
